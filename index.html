@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="notification-bar" id="notificationBar">
+        <p>🚀 Special Offer: Get 30% off on all our services this month!</p>
+        <button class="close-notification" id="closeNotification">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="fas fa-rocket"></i> NovaTech
+            </a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                
+                <li class="dropdown">
+                    <a href="#services" class="nav-link">Services</a>
+                    <div class="dropdown-content">
+                        <a href="#web-dev">Web Development</a>
+                        <a href="#mobile-dev">Mobile Apps</a>
+                        <a href="#ui-ux">UI/UX Design</a>
+                        <a href="#digital-marketing">Digital Marketing</a>
+                    </div>
+                </li>
+                
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <div class="nav-search">
+                    <input type="text" placeholder="Search..." id="searchInput">
+                    <button id="searchButton">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </ul>
+        </div>
+    </nav>
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Innovative Solutions for Digital Transformation</h1>
+            <p>We create responsive, user-friendly websites and applications that help businesses grow in the digital age. Our team of experts delivers cutting-edge solutions tailored to your needs.</p>
+            
+            <div class="cta-buttons">
+                <a href="#contact" class="cta-button">Get Started Today</a>
+                <a href="#about" class="cta-button secondary">Learn About Us</a>
+            </div>
+        </div>
+        <div class="scroll-down" id="scrollDown">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+    <section id="features">
+        <h2>Our Key Features</h2>
+        <div class="features">
+            <div class="feature-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Responsive Design</h3>
+                <p>Our websites look perfect on all devices, from desktop computers to mobile phones.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Performance</h3>
+                <p>We optimize every aspect of your website to ensure lightning-fast loading times.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Secure & Reliable</h3>
+                <p>Your data and your customers' information are protected with the highest security standards.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>SEO Optimized</h3>
+                <p>Get better search engine rankings with our SEO-friendly website structures.</p>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Our Story</h3>
+                <p>Founded in 2015, NovaTech began as a small startup with a vision to revolutionize digital experiences. Today, we're a leading digital agency with over 50 employees and a portfolio of 250+ successful projects.</p>
+                <p>Our mission is to bridge the gap between technology and business needs, creating solutions that not only look amazing but also drive real results for our clients.</p>
+                <p>We believe in the power of collaboration, innovation, and continuous learning. Our team stays at the forefront of technology trends to deliver cutting-edge solutions.</p>
+                
+                <h3>Our Values</h3>
+                <div class="values">
+                    <div class="value-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Collaboration</h4>
+                        <p>We work closely with our clients to understand their unique needs.</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Innovation</h4>
+                        <p>We constantly explore new technologies and creative approaches.</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Integrity</h4>
+                        <p>We maintain transparency and honesty in all our dealings.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Our Team at Work">
+            </div>
+        </div>
+    </section>
+    <section id="statistics">
+        <h2>Our Achievements</h2>
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" data-count="250">0</div>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-count="150">0</div>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-count="5">0</div>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-count="24">0</div>
+                <p>Support Hours</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>Have a project in mind? We'd love to hear about it. Send us a message and we'll respond as soon as possible.</p>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Our Address</h4>
+                        <p>123 Innovation Drive, Tech City, TC 10101</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone Number</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email Address</h4>
+                        <p>info@novatech.example.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Working Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Service Interested In</label>
+                        <select id="service" name="service">
+                            <option value="">Select a service</option>
+                            <option value="web">Web Development</option>
+                            <option value="mobile">Mobile App Development</option>
+                            <option value="design">UI/UX Design</option>
+                            <option value="marketing">Digital Marketing</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.177858804427!2d-73.98784468459418!3d40.70555197933206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a315cdf4c9b%3A0x8b934de5cae6f7a!2sTech%20City%20Innovation%20Center!5e0!3m2!1sen!2sus!4v1681234567890!5m2!1sen!2sus" 
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+    <section class="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-slider" id="testimonialSlider">
+            <div class="slider-container" id="sliderContainer">
+                <div class="testimonial-slide">
+                    <p>"NovaTech transformed our online presence completely. Our website traffic increased by 200% after they redesigned our site. Highly recommended!"</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="client-avatar">
+                        <div class="client-details">
+                            <h4>Michael Rodriguez</h4>
+                            <p>CEO, TechVision Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p>"The team at NovaTech is exceptional. They delivered our project ahead of schedule and exceeded our expectations. Will definitely work with them again."</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" class="client-avatar">
+                        <div class="client-details">
+                            <h4>Sarah Johnson</h4>
+                            <p>Marketing Director, BrightFuture Co.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p>"Professional, creative, and reliable. NovaTech helped us build an e-commerce platform that increased our sales by 150%. Outstanding service!"</p>
+                    <div class="client-info">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Client" class="client-avatar">
+                        <div class="client-details">
+                            <h4>David Chen</h4>
+                            <p>Founder, UrbanStyle Fashion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-nav" id="sliderNav">
+                <div class="slider-dot active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+        </div>
+    </section>
+    <section class="newsletter">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to our newsletter for the latest updates, tips, and exclusive offers.</p>
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </sectio>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>NovaTech</h3>
+                <p>Creating innovative digital solutions that drive business growth and enhance user experiences.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-column">
+                <h3>Services</h3>
+                <a href="#web-dev">Web Development</a>
+                <a href="#mobile-dev">Mobile Apps</a>
+                <a href="#ui-ux">UI/UX Design</a>
+                <a href="#digital-marketing">Digital Marketing</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 NovaTech. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> for the digital world.</p>
+        </div>
+    </footer>
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Thank you for subscribing!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
